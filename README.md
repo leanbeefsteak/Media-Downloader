@@ -1,3 +1,5 @@
+CURRENT ISSUES WITH MAC
+
 # Media Downloader
 
 A small app that downloads videos as MP4 or audio as MP3 from YouTube and most other video sites. Paste a link, press Download.
